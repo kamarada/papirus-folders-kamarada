@@ -1,7 +1,7 @@
 # Maintainer: Mark Wagie <mark@manjaro.org>
 
 pkgname=papirus-folders
-pkgver=1.9.0
+pkgver=1.10.0
 pkgrel=1
 pkgdesc="Allows changing the color of folders in Papirus icon theme and its forks"
 arch=('any')
@@ -10,13 +10,13 @@ license=('MIT')
 depends=('bash' 'papirus-icon-theme')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz"
         "$pkgname.hook")
-sha256sums=('0e41e34c637b7bfad716fa06c1df35833968b220e47e3b73ba34918907ac3009'
+sha256sums=('3abff1eab54abe4ad0191013d0ccb85a79968fbf594b6732fad0205771f94639'
             'b6f52cab4c7a42e85b7e3cc0160bb9cf060aed20ab78ee2135a3f18dcaf6e92c')
 
 package() {
-	cd "$pkgname-$pkgver"
-	make ZSHCOMPDIR="/usr/share/zsh/site-functions" DESTDIR="$pkgdir" install
+  cd "$pkgname-$pkgver"
+  make ZSHCOMPDIR="/usr/share/zsh/site-functions" DESTDIR="$pkgdir" install
 
-	install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname"
-	install -Dm644 "$srcdir/$pkgname.hook" -t "$pkgdir/usr/share/libalpm/hooks"
+  install -Dm644 LICENSE -t "$pkgdir/usr/share/licenses/$pkgname"
+  install -Dm644 "$srcdir/$pkgname.hook" -t "$pkgdir/usr/share/libalpm/hooks"
 }
