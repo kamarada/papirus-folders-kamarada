@@ -1,7 +1,7 @@
-# Maintainer: Mark Wagie <mark@manjaro.org>
+# Maintainer: Mark Wagie <mark at manjaro dot org>
 
 pkgname=papirus-folders
-pkgver=1.12.1
+pkgver=1.13.0
 pkgrel=1
 pkgdesc="Allows changing the color of folders in Papirus icon theme and its forks"
 arch=('any')
@@ -10,7 +10,7 @@ license=('MIT')
 depends=('bash' 'papirus-icon-theme')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz"
         "$pkgname.hook")
-sha256sums=('e0079af92ffc1b16eebd0f182d740e85aa2e34450cf0f191c229a568fcc5bee0'
+sha256sums=('a1a80aa8fe2d9cb5c9d56b8f3beef8eb98fffa36870c7c7a37e355831b833ced'
             'b6f52cab4c7a42e85b7e3cc0160bb9cf060aed20ab78ee2135a3f18dcaf6e92c')
 
 package() {
